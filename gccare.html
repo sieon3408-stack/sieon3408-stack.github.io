@@ -594,6 +594,19 @@ details.more > summary { font-size: 15px; font-weight: 700; }
   .foot { grid-template-columns: 1.4fr 1fr 1fr 1fr !important; }
 }
 @media (min-width: 961px) and (max-width: 1140px) { .main-grid { grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; } }
+.callout .proof { list-style: none; padding: 0; margin: -4px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.callout .proof li { font-size: 13px; font-weight: 600; color: var(--color-primary); background: var(--color-background); border: 2px solid var(--color-primary); border-radius: 999px; padding: 4px 12px; }
+.faq { padding: 64px 0 0; }
+.faq-lead { margin: -16px 0 24px; font-size: 15px; color: var(--secondary-text); }
+.faq-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.faq-grid a { display: flex; flex-direction: column; text-decoration: none; color: inherit; border: 2px solid var(--color-cloud-300); border-radius: 14px; padding: 18px 20px; transition: transform 300ms var(--springy), border-color 200ms; }
+.faq-grid a:hover { transform: translateY(-4px); border-color: var(--color-primary); }
+.faq-grid .q { font-size: 18px; font-weight: 700; color: var(--color-secondary); margin-bottom: 8px; }
+.faq-grid p { margin: 0 0 12px; font-size: 15px; line-height: 1.6; flex: 1; }
+.faq-grid .go { font-family: var(--font-family-mono); font-size: 12px; color: var(--color-primary); }
+@media (max-width: 900px) { .faq-grid { grid-template-columns: 1fr; } }
+@media print { .faq-grid { grid-template-columns: repeat(3, 1fr) !important; } .faq { padding-top: 32px; } .faq-grid a { break-inside: avoid; padding: 12px 14px; } }
+
 </style>
 </head>
 <body>
@@ -622,10 +635,11 @@ details.more > summary { font-size: 15px; font-weight: 700; }
   </div>
   <div class="wrapper hero-inner">
     <div>
-      <div class="wordmark">WOOF!<small>for Pets &amp; Their People</small></div>
+      <div class="wordmark">WOOF!<small>for People &amp; Their Health</small></div>
       <div class="callout">
-        <p><strong>🌈 고객의 물음표 끝에 무지개를 띄워요.</strong></p>
-        <p>피부과 네트워크 병원 마케팅 약 3년, 반려견 피트니스·재활 센터 서비스 운영 1년 반. 고객이 망설이는 이유를 상담과 데이터에서 찾아 서비스 구성·운영 정책·화면을 다시 설계해 온 김시언이에요. 이 페이지에는 <a href="#cases">서비스를 어떻게 기획하고 고쳤는지</a>와 <a href="#gallery">직접 만든 결과물</a>을 모았어요.</p>
+        <p><strong>🌈 검사 결과 다음 페이지를 설계해요.</strong></p>
+        <p>사람 병원 3년, 반려견 재활 센터 1년 반. 진단 → 맞춤 제안 → 꾸준한 이용으로 이어지는 서비스를 직접 구성하고, 운영 정책을 고쳐 숫자로 확인해 온 서비스 기획자 김시언이에요.</p>
+        <ul class="proof"><li>헬스케어 3년+</li><li>진단 기반 맞춤 패키지 설계</li><li>운영 정책 개편 → 매출 +31%</li><li>AI로 일하기 · Claude·Gemini</li></ul>
         <p class="source">📌 작업 출처 · 독핏코리아 공식 인스타그램 <a href="https://www.instagram.com/dogfit.official/" target="_blank" rel="noopener">@dogfit.official ↗</a> (직접 운영)</p>
         <a class="btn" href="#cases">케이스 스터디 보기 <span class="arr">↓</span></a>
       </div>
@@ -659,6 +673,17 @@ details.more > summary { font-size: 15px; font-weight: 700; }
         <rect x="20" y="52" width="22" height="5" rx="2" fill="#e60067"/>
       </svg>
     </div>
+  </div>
+</section>
+
+<!-- ── 먼저 물어보실 것 같아서 : 반박형 Q&A ── -->
+<section class="wrapper faq" id="faq">
+  <h2 class="section-title">먼저 물어보실 것 같아서</h2>
+  <p class="faq-lead">IDFA 모집에서 CTR 10.30%를 낸 건 고객의 의문을 먼저 짚는 반박형 문구였어요. 같은 방식을 제 이력에도 써 봤어요.</p>
+  <div class="faq-grid">
+    <a href="#case-aqua"><span class="q">Q. 마케터 아닌가요?</span><p>서비스 구성과 가격, 운영 정책을 직접 정하고, 런칭하고, 반응을 보고 다시 설계했어요.</p><span class="go">CASE 01 · 02 →</span></a>
+    <a href="#earlier"><span class="q">Q. 반려동물에서 사람 헬스케어로?</span><p>경력 중 3년은 사람 병원이에요. 그리고 보호자가 결정하고 반려견이 이용하는 구조는, 담당자가 도입하고 임직원이 이용하는 B2B 헬스케어와 같아요.</p><span class="go">Earlier Work →</span></a>
+    <a href="#case-pr"><span class="q">Q. IT 프로젝트 경험은?</span><p>예약 랜딩, 시술 페이지, 홈페이지 정보 구조를 설계했고, 지금 보시는 이 사이트도 Claude로 직접 만들어 배포했어요.</p><span class="go">CASE 05 →</span></a>
   </div>
 </section>
 
